@@ -2,7 +2,7 @@
 
 An end-to-end analysis of Steam game reviews built around a developer question: **Which recurring player complaints should we investigate first?** The saved run analyzed **96,060 English-language reviews across 982 games** with usable text, from 1,000 Steam Top Sellers targeted.
 
-**[View the analysis notebook](Steam_NLP_Analysis.ipynb)** · **[Download the results](https://github.com/neharaj3sh/Steam_NLP_Analysis/releases/download/v1.0.0/steam_all_results.zip)** · **[Open Patchnote](https://patchnote-review-lab.vercel.app/)**
+**[Browse the results](results/)** · **[View the analysis notebook](Steam_NLP_Analysis.ipynb)** · **[Download the results](https://github.com/neharaj3sh/Steam_NLP_Analysis/releases/download/v1.0.0/steam_all_results.zip)** · **[Open Patchnote](https://patchnote-review-lab.vercel.app/)**
 
 ## Patchnote: interactive dashboard
 
