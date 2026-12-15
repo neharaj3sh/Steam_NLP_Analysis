@@ -2,6 +2,8 @@
 
 An end-to-end analysis of Steam game reviews built around a developer question: **Which recurring player complaints should we investigate first?** The saved run analyzed **96,060 English-language reviews across 982 games** with usable text, from 1,000 Steam Top Sellers targeted.
 
+**[View the analysis notebook](Steam_NLP_Analysis.ipynb)** · **[Download the results](https://github.com/neharaj3sh/Steam_NLP_Analysis/releases/download/v1.0.0/steam_all_results.zip)** · **[Open Patchnote](https://patchnote-review-lab.vercel.app/)**
+
 ## Patchnote: interactive dashboard
 
 **[Open Patchnote on Vercel](https://patchnote-review-lab.vercel.app/)**
@@ -31,7 +33,7 @@ Patchnote is hosted separately; you do not need to run the analysis to use it.
 
 ## Download and explore the results
 
-**[Download steam_all_results.zip](https://github.com/neharaj3sh/steam_nlp_analysis/releases/download/v1.0.0/steam_all_results.zip)** from the v1.0.0 GitHub Release. The archive contains 23 files. Start with these:
+**[Download steam_all_results.zip](https://github.com/neharaj3sh/Steam_NLP_Analysis/releases/download/v1.0.0/steam_all_results.zip)** from this repository’s v1.0.0 GitHub Release. The archive contains 23 files. Start with these:
 
 | Files | Use them to… |
 | --- | --- |
@@ -44,4 +46,4 @@ Patchnote is hosted separately; you do not need to run the analysis to use it.
 
 Open the CSVs in Excel, pandas, or another analysis tool. The results describe a snapshot of sampled English reviews, not all Steam players or all reviews for a game. A keyword match is a lead to investigate, not a confirmed bug. Review text comes from Steam users; this project does not claim ownership of it.
 
-**Sources and credit:** [Steam Store Top Sellers](https://store.steampowered.com/search/?filter=topsellers), [Steam review API](https://partner.steamgames.com/doc/store/getreviews), [Steam Community](https://steamcommunity.com/), and [Vinit Mehra’s original analysis project](https://github.com/vinit714/Steam-Game-Review-Analysis-Using-NLP-and-Clustering), credited in the notebook.
+**Data sources:** [Steam Store Top Sellers](https://store.steampowered.com/search/?filter=topsellers), [Steam review API](https://partner.steamgames.com/doc/store/getreviews), and [Steam Community](https://steamcommunity.com/).
